@@ -1,0 +1,25 @@
+@import './fonts.css';
+@import './tailwind.css';
+@import './theme.css';
+
+/* EVA Pharma global background on all pages */
+html,
+body,
+#root {
+  min-height: 100%;
+  height: 100%;
+}
+
+body {
+  background-color: #0a0a0a;
+  /* Background image: use local file (recommended) or Google Drive link below */
+  background-image: url('/evapharma-bg.png');
+  /* Optional: try Google Drive (may not work due to CORS – if so, download and place as public/evapharma-bg.png) */
+  /* background-image: url('https://drive.google.com/uc?export=view&id=10FBlJCim0A_Tl7TN71OQcbmWipBdPw9'); */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+/* If image is missing, solid black. Download from: https://drive.google.com/file/d/10FBlJCim0A_Tl7TN71OQcbmWipBdPw9/view?usp=drive_link and save as public/evapharma-bg.png */
